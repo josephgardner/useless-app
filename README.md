@@ -45,6 +45,8 @@ Install the resulting APK on a connected device:
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
+For signed APK creation, versioning, key management, and itch.io distribution, see [docs/release.md](docs/release.md).
+
 ## Project layout
 
 ```text
